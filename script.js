@@ -154,7 +154,7 @@ const projects = [
   },
   {
     id: "jewelry-software",
-    title: "Jewelry Retail Inventory & Checkout Software",
+    title: "Jewelry Business Inventory & Checkout Software",
     date: "Summer 2025",
     category: "Java Application, Excel Sync & Label Automation",
     summary: "A custom Java desktop app to replace handwritten sales tickets and manual spreadsheet management across a 30+ year master Excel database. Automates live checkout, inventory management (such as repricing and updating records), sold-item inventory updates, customer and Mailchimp syncing, barcode generation, and DYMO label printing.",
